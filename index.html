@@ -1,0 +1,251 @@
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+		webhookUrl: 'file:///C:/Users/ESTACION/Downloads/lingualab.html'
+	});
+</script>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LinguaLab – Plataforma de Prácticas Multilingües</title>
+
+<!-- Fuente moderna y llamativa -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --color-primario: #ff8a3d;
+        --color-secundario: #ffb36b;
+        --color-fondo: #fff7f0;
+        --color-texto: #3d2f29;
+        --color-blanco: #ffffff;
+        --color-sombra: rgba(0, 0, 0, 0.12);
+    }
+
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: var(--color-fondo);
+        color: var(--color-texto);
+        line-height: 1.7;
+        overflow-x: hidden;
+        font-size: 18px;
+    }
+
+    /* HERO */
+    header {
+        background: linear-gradient(135deg, var(--color-secundario), var(--color-primario));
+        color: white;
+        padding: 110px 25px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    header::before {
+        content: "";
+        position: absolute;
+        top: -120px;
+        left: -140px;
+        width: 450px;
+        height: 450px;
+        background: rgba(255,255,255,0.18);
+        border-radius: 50%;
+        animation: float 6s infinite ease-in-out alternate;
+    }
+
+    header h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    header p {
+        font-size: 1.3rem;
+        max-width: 750px;
+        margin: auto;
+        margin-bottom: 25px;
+        font-weight: 300;
+    }
+
+    @keyframes float {
+        from { transform: translateY(0px) rotate(0deg); }
+        to { transform: translateY(40px) rotate(12deg); }
+    }
+
+    .btn {
+        background: var(--color-blanco);
+        color: var(--color-primario);
+        padding: 16px 30px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: 0.3s;
+        border: 2px solid transparent;
+        font-size: 1.1rem;
+    }
+
+    .btn:hover {
+        background: var(--color-secundario);
+        border-color: var(--color-blanco);
+        color: white;
+        transform: scale(1.08);
+    }
+
+    /* SECCIONES */
+    section {
+        padding: 70px 25px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: var(--color-primario);
+        font-size: 2.4rem;
+        font-weight: 700;
+    }
+
+    ul {
+        font-size: 1.15rem;
+        line-height: 1.9;
+    }
+
+    /* CARDS */
+    .cards {
+        display: grid;
+        gap: 25px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 16px;
+        box-shadow: 0 3px 12px var(--color-sombra);
+        transition: 0.3s;
+        cursor: pointer;
+        text-align: center;
+        font-size: 1.1rem;
+    }
+
+    .card h3 {
+        font-size: 1.4rem;
+        margin-bottom: 10px;
+        color: var(--color-primario);
+        font-weight: 600;
+    }
+
+    .card:hover {
+        transform: translateY(-6px) scale(1.04);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+    }
+
+    /* FORMULARIO */
+    .iframe-container {
+        opacity: 0;
+        animation: fadeInForms 1.2s ease forwards;
+        animation-delay: 0.4s;
+    }
+
+    @keyframes fadeInForms {
+        to { opacity: 1; }
+    }
+
+    /* FOOTER */
+    footer {
+        background: #2b2b2b;
+        color: white;
+        text-align: center;
+        padding: 35px 10px;
+        margin-top: 40px;
+        font-size: 1rem;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+    <h1>LinguaLab – Plataforma de Prácticas Multilingües</h1>
+    <p>Un espacio diseñado para acompañar a estudiantes internacionales en su aprendizaje lingüístico mediante retos, actividades dinámicas y tutorías.</p>
+    <a href="#registro" class="btn">Quiero participar</a>
+</header>
+
+<!-- ¿Qué es LinguaLab? -->
+<section id="que-es">
+    <h2>¿Qué es LinguaLab?</h2>
+    <p style="font-size:1.15rem;">
+        LinguaLab es una iniciativa de la <strong>Universidad Global Europea</strong> que acompaña a estudiantes internacionales
+        en el desarrollo de habilidades comunicativas mediante actividades reales, retos semanales, tutorías y recursos personalizados.
+    </p>
+</section>
+
+<!-- Objetivos -->
+<section id="objetivos">
+    <h2>Objetivos del programa</h2>
+    <ul>
+        <li>Potenciar habilidades lingüísticas en varios idiomas.</li>
+        <li>Facilitar la adaptación cultural y académica.</li>
+        <li>Promover tutorías y retroalimentación individualizada.</li>
+        <li>Fomentar una comunidad internacional de aprendizaje.</li>
+        <li>Brindar acceso a actividades prácticas semanales.</li>
+    </ul>
+</section>
+
+<!-- Actividades y beneficios -->
+<section id="actividades">
+    <h2>Actividades y beneficios</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Retos semanales</h3>
+            <p>Situaciones reales de conversación para aplicar lo aprendido.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tutorías personalizadas</h3>
+            <p>Apoyo directo de especialistas en aprendizaje de idiomas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Material descargable</h3>
+            <p>Guías, ejercicios y recursos exclusivos según tu nivel.</p>
+        </div>
+
+        <div class="card">
+            <h3>Acompañamiento 24/7</h3>
+            <p>Asistencia a toda hora para resolver dudas y reforzar tu aprendizaje.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="registro">
+    <h2>Registro</h2>
+    <p>Regístrate para participar en LinguaLab:</p>
+
+    <div class="iframe-container">
+        <iframe 
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdZg6C7J_JwoGvlyMGSJ-9wxYqGHkh-NWkr0uuJxn1SwXlQLQ/viewform?embedded=true"
+            width="100%" height="950" frameborder="0" marginheight="0" marginwidth="0">
+            Cargando…
+        </iframe>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    Universidad Global Europea · Prototipo académico para el curso de Automatización de Procesos
+</footer>
+
+</body>
+</html>
